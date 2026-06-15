@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="full" data-countdown="on" data-flags="on">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Civic Day · London Edition — 18 June 2026</title>
+<link rel="stylesheet" href="fonts.css">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="civic.css">
+</head>
+<body>
+
+<template id="__bundler_thumbnail" data-bg-color="#070D24">
+  <svg viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg">
+    <rect width="120" height="80" fill="#070D24"></rect>
+    <path d="M8 34 C 28 22, 48 46, 68 34 S 104 22, 112 30" fill="none" stroke="#1EB53A" stroke-width="6" stroke-linecap="round"></path>
+    <path d="M8 42 C 28 30, 48 54, 68 42 S 104 30, 112 38" fill="none" stroke="#F4F8FF" stroke-width="6" stroke-linecap="round"></path>
+    <path d="M8 50 C 28 38, 48 62, 68 50 S 104 38, 112 46" fill="none" stroke="#0072C6" stroke-width="6" stroke-linecap="round"></path>
+    <text x="60" y="68" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="9" letter-spacing="2" fill="#8CE6A8">CIVIC DAY</text>
+  </svg>
+</template>
+<div class="grain"></div>
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<header id="site-header">
+  <div class="head-in">
+    <a href="#hero" class="brand"><img src="assets/logo.png" alt="The Civic Day Series"></a>
+    <nav class="head-nav">
+      <a href="#featuring">Featured Guest</a>
+      <a href="#panelists">Panelists</a>
+      <a href="#ask">Q&amp;A</a>
+      <a href="#venue">Venue</a>
+      <a class="btn-pill" href="https://bit.ly/3RNkmQJ" target="_blank" rel="noopener">Register</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="hero" data-screen-label="Hero">
+  <canvas id="hero-gl" aria-hidden="true"></canvas>
+  <div class="hero-vignette" aria-hidden="true"></div>
+  <div class="hero-skyline" aria-hidden="true">
+    <svg viewBox="0 0 1440 150" fill="currentColor" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 150 L0 118 L60 118 L60 96 L84 96 L84 118 L150 118 L150 104 L210 104 L210 122 L268 122 L268 60 L274 60 L274 48 L286 48 L286 60 L292 60 L292 122 L350 122 L350 110 L420 110 L420 126 L500 126 L500 92 L560 92 L560 126 L640 126 L640 84 L646 84 L660 28 L674 84 L680 84 L680 126 L760 126 L760 100 L830 100 L830 118 L900 118 L900 70 L908 70 L908 58 L902 58 L920 22 L938 58 L932 58 L932 70 L940 70 L940 118 L1010 118 L1010 96 L1080 96 L1080 124 L1160 124 L1160 88 L1166 88 L1166 76 L1178 76 L1178 88 L1184 88 L1184 124 L1260 124 L1260 106 L1330 106 L1330 120 L1440 120 L1440 150 Z"></path>
+      <circle cx="1080" cy="60" r="34" fill="none" stroke="currentColor" stroke-width="5"></circle>
+      <line x1="1080" y1="26" x2="1080" y2="94" stroke="currentColor" stroke-width="3"></line>
+      <line x1="1046" y1="60" x2="1114" y2="60" stroke="currentColor" stroke-width="3"></line>
+    </svg>
+  </div>
+
+  <div class="hero-inner">
+    <div class="hero-timer" id="countdown" data-hero-seq="">
+      <span class="ht-label">Doors open in</span>
+      <span class="ht-grid">
+        <span class="ht-cell"><span class="ht-num" id="cd-d">—</span><span class="ht-cap">Days</span></span>
+        <span class="ht-sep">:</span>
+        <span class="ht-cell"><span class="ht-num" id="cd-h">—</span><span class="ht-cap">Hrs</span></span>
+        <span class="ht-sep">:</span>
+        <span class="ht-cell"><span class="ht-num" id="cd-m">—</span><span class="ht-cap">Min</span></span>
+        <span class="ht-sep">:</span>
+        <span class="ht-cell"><span class="ht-num" id="cd-s">—</span><span class="ht-cap">Sec</span></span>
+      </span>
+      <span id="cd-live" hidden="">Happening now</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="line"><span class="li" data-hero-line="">Civic Day</span></span>
+      <span class="line"><span class="li grad" data-hero-line="">London</span></span>
+    </h1>
+    <p class="hero-edition" data-hero-seq="">Edition</p>
+    <p class="hero-sub" data-hero-seq="">The ongoing national conversation is coming to the United Kingdom.</p>
+    <div class="hero-meta" data-hero-seq="">
+      <span class="chip"><span class="dot"></span>Thursday, 18th June 2026 · 6:00 PM</span>
+      <span class="chip"><span class="dot"></span>Westminster Chapel, London SW1E 6BS</span>
+    </div>
+    <div class="hero-cta" data-hero-seq="">
+      <a class="btn-major" data-magnetic="" href="https://bit.ly/3RNkmQJ" target="_blank" rel="noopener">Register to attend</a>
+      <a class="btn-ghost" data-magnetic="" href="#venue">Venue &amp; directions</a>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>Scroll</span><span class="stem"></span></div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-inner">
+    <div class="marquee-set">
+      <span>18 June 2026 — 6:00 PM</span><i>✦</i>
+      <span>Westminster Chapel · London</span><i>✦</i>
+      <span>The National Conversation</span><i>✦</i>
+      <span>Civic Day · London Edition</span><i>✦</i>
+    </div>
+    <div class="marquee-set">
+      <span>18 June 2026 — 6:00 PM</span><i>✦</i>
+      <span>Westminster Chapel · London</span><i>✦</i>
+      <span>The National Conversation</span><i>✦</i>
+      <span>Civic Day · London Edition</span><i>✦</i>
+    </div>
+  </div>
+</div>
+
+<!-- ============ FEATURING ============ -->
+<section id="featuring" data-screen-label="Featured Guest">
+  <div class="sec-in">
+    <div class="feat-grid">
+      <div class="feat-media" data-reveal="">
+        <div class="frame"><img id="feat-img" src="assets/vp-jalloh.jpg" alt="Hon. Dr. Mohamed Juldeh Jalloh, Vice President of the Republic of Sierra Leone"></div>
+        <div class="flag-tag">
+          <span class="flag-strip" aria-hidden="true"><i style="background:#1EB53A"></i><i style="background:#fff"></i><i style="background:#0072C6"></i></span>
+          Sierra Leone
+        </div>
+      </div>
+      <div class="feat-copy">
+        <span class="sec-no" data-reveal="">01 — Featured Guest</span>
+        <p class="eyebrow-script" data-reveal="">featuring</p>
+        <h2 class="feat-name">
+          <span class="line"><span class="li" data-feat-line="">Hon. Dr. Mohamed</span></span>
+          <span class="line"><span class="li" data-feat-line="">Juldeh Jalloh</span></span>
+        </h2>
+        <p class="feat-role" data-reveal="">Vice President of the Republic of Sierra Leone</p>
+        <p class="feat-sub" data-reveal="">Leading the conversation as Civic Day crosses the Atlantic to meet the diaspora in London.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOST ============ -->
+<section id="host" data-screen-label="Host">
+  <div class="sec-in">
+    <div class="host-grid">
+      <div class="host-copy">
+        <span class="sec-no" data-reveal="">02 — Your Host</span>
+        <p class="eyebrow-script" data-reveal="">host</p>
+        <h2 class="feat-name">
+          <span class="line"><span class="li" data-host-line="">Chernor Bah</span></span>
+        </h2>
+        <p class="feat-role" data-reveal="">Minister of Information and Civic Education</p>
+        <p class="feat-sub" data-reveal="">Convener of the Civic Day Series — bringing the national conversation to citizens at home and abroad.</p>
+      </div>
+      <div class="host-photo" data-reveal=""><img src="assets/headshot-bah.jpg" alt="Chernor Bah, Minister of Information and Civic Education"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PANELISTS ============ -->
+<section id="panelists" data-screen-label="Panelists">
+  <div class="rail-viewport">
+    <div class="rail-track">
+      <div class="rail-head">
+        <span class="sec-no">03 — On Stage</span>
+        <p class="eyebrow-script">panelists</p>
+        <h2>The<br>Panel</h2>
+        <p>Five voices shaping policy across health, trade, finance, lands and national cohesion.</p>
+        <p class="rail-hint">Scroll →</p>
+      </div>
+      <article class="panel-card">
+        <span class="no">01</span>
+        <div class="pc-photo"><img src="assets/headshot-demby.jpg" alt="Dr. Austin Demby"></div>
+        <h3>Dr. Austin Demby</h3>
+        <p>Minister of Health</p>
+      </article>
+      <article class="panel-card">
+        <span class="no">02</span>
+        <div class="pc-photo"><img src="assets/headshot-sesay.jpg" alt="Alpha Ibrahim Sesay"></div>
+        <h3>Alpha Ibrahim Sesay</h3>
+        <p>Minister of Trade and Industry</p>
+      </article>
+      <article class="panel-card">
+        <span class="no">03</span>
+        <div class="pc-photo"><img src="assets/headshot-alie.jpg" alt="Kadiatu Alie"></div>
+        <h3>Kadiatu Alie</h3>
+        <p>Deputy Minister of Finance</p>
+      </article>
+      <article class="panel-card">
+        <span class="no">04</span>
+        <div class="pc-photo"><img src="assets/headshot-senesie.jpg" alt="Dr. Turad Senesie"></div>
+        <h3>Dr. Turad Senesie</h3>
+        <p>Minister of Lands, Housing and Country Planning</p>
+      </article>
+      <article class="panel-card">
+        <span class="no">05</span>
+        <div class="pc-photo"><img src="assets/headshot-samai.jpg" alt="Hawa Samai"></div>
+        <h3>Hawa Samai</h3>
+        <p>Executive Secretary, Independent Commission for Peace and National Cohesion</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRAMME ============ -->
+<section id="programme" data-screen-label="Programme">
+  <div class="prog-in" data-reveal="">
+    <p class="eyebrow-script">programme</p>
+    <h2>Full programme to be announced</h2>
+  </div>
+</section>
+
+<!-- ============ Q&A ============ -->
+<section id="ask" data-screen-label="Q&amp;A">
+  <div class="sec-in">
+    <div class="reg-grid">
+      <div>
+        <span class="sec-no" data-reveal="">04 — Live Q&amp;A</span>
+        <p class="eyebrow-script" data-reveal="">got questions?</p>
+        <h2 class="reg-title">
+          <span class="line" style="display:block;overflow:hidden;"><span class="li" data-ask-line="">Ask the</span></span>
+          <span class="line" style="display:block;overflow:hidden;"><span class="li grad" data-ask-line="">panel.</span></span>
+        </h2>
+        <p class="reg-sub" data-reveal="">Put your question to the Vice President, your host and the panel on Slido — submit it before the event or live from the room.</p>
+        <div class="reg-actions" data-reveal="">
+          <a class="btn-ghost" data-magnetic="" href="https://bit.ly/4uv22t6" target="_blank" rel="noopener">Ask on Slido — bit.ly/4uv22t6</a>
+        </div>
+      </div>
+      <div data-reveal="">
+        <div class="qr-card tilt-l">
+          <img class="qr-img" src="assets/qr-slido.png" alt="QR code — submit a question on Slido">
+          <span class="qr-cap">Scan to ask</span>
+          <span class="qr-link">bit.ly/4uv22t6</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VENUE ============ -->
+<section id="venue" data-screen-label="Venue">
+  <div class="sec-in">
+    <span class="sec-no" data-reveal="" style="justify-content:center; display:inline-flex;">05 — The Venue</span>
+    <h2 class="venue-name">
+      <span class="line" style="display:block;overflow:hidden;"><span class="li" data-venue-line="">Westminster</span></span>
+      <span class="line outline" style="display:block;overflow:hidden;"><span class="li" data-venue-line="">Chapel</span></span>
+    </h2>
+    <p class="venue-addr" data-reveal="">Buckingham Gate · London, England SW1E 6BS</p>
+    <div class="venue-meta" data-reveal="">
+      <span class="chip"><span class="dot"></span>Thursday, 18th June 2026</span>
+      <span class="chip"><span class="dot"></span>Doors 6:00 PM</span>
+    </div>
+    <div class="venue-cta" data-reveal="">
+      <a class="btn-major" data-magnetic="" href="https://www.google.com/maps/dir/?api=1&amp;destination=FVX6%2BHQ+London%2C+United+Kingdom" target="_blank" rel="noopener">Get directions from your location</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REGISTER ============ -->
+<section id="register" data-screen-label="Register">
+  <div class="sec-in">
+    <div class="reg-grid">
+      <div>
+        <span class="sec-no" data-reveal="">06 — RSVP</span>
+        <p class="eyebrow-script" data-reveal="">join us</p>
+        <h2 class="reg-title">
+          <span class="line" style="display:block;overflow:hidden;"><span class="li" data-reg-line="">Be in</span></span>
+          <span class="line" style="display:block;overflow:hidden;"><span class="li grad" data-reg-line="">the room.</span></span>
+        </h2>
+        <p class="reg-sub" data-reveal="">Seats are limited. Register now to join the Vice President, your host and the panel in London.</p>
+        <div class="reg-actions" data-reveal="">
+          <a class="btn-major" data-magnetic="" href="https://bit.ly/3RNkmQJ" target="_blank" rel="noopener">Register — bit.ly/3RNkmQJ</a>
+          <span class="reg-phone">For more info <strong>+232 80 002264</strong></span>
+        </div>
+      </div>
+      <div data-reveal="">
+        <div class="qr-card">
+          <div id="qr"></div>
+          <span class="qr-cap">Scan to register</span>
+          <span class="qr-link">bit.ly/3RNkmQJ</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer data-screen-label="Footer">
+  <img class="foot-logo" src="assets/logo.png" alt="The Civic Day Series">
+  <div class="foot-mark" aria-hidden="true">Civic Day London</div>
+  <div class="foot-row">
+    <span>The Civic Day Series · London Edition</span>
+    <a href="https://bit.ly/3RNkmQJ" target="_blank" rel="noopener">bit.ly/3RNkmQJ</a>
+    <span>+232 80 002264</span>
+    <span>18 · 06 · 2026</span>
+  </div>
+</footer>
+
+<div id="tweaks-root"></div>
+
+<script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+<script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://unpkg.com/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="civic-hero.js"></script>
+<script src="civic-main.js"></script>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="civic-tweaks.jsx"></script>
+
+</body>
+</html>
