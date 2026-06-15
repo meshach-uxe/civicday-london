@@ -139,7 +139,7 @@
   onScroll();
 
   /* ================= countdown ================= */
-  const EVENT_TS = new Date('2026-06-18T18:00:00+01:00').getTime();
+  const EVENT_TS = new Date('2026-06-18T16:30:00+01:00').getTime();
   const cdEls = {
     d: document.getElementById('cd-d'), h: document.getElementById('cd-h'),
     m: document.getElementById('cd-m'), s: document.getElementById('cd-s')
